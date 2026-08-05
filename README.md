@@ -24,12 +24,14 @@ release/
 ## Citation
 
 ```bibtex
-@article{litvak2026severance,
-  title   = {The Severance Problem: LLMs are Unaware of the Person Beyond the Prompt},
-  author  = {Litvak, Dor and Leqi, Liu},
-  year    = {2026},
-  note    = {HUMAIN Lab, The University of Texas at Austin},
-  url     = {https://dorlitvak.github.io/severance}
+@misc{litvak2026severance,
+      title={The Severance Problem: LLMs are Unaware of the Person Beyond the Prompt}, 
+      author={Dor Litvak and Liu Leqi},
+      year={2026},
+      eprint={2607.14250},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2607.14250}, 
 }
 ```
 
